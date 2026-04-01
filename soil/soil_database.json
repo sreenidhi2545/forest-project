@@ -1,0 +1,16 @@
+[
+    {
+        "lat": 17.123,
+        "lon": 78.543,
+        "soil_type": "Red Soil",
+        "ph": 6.8,
+        "organic_matter": 2.1
+    },
+    {
+        "lat": 17.124,
+        "lon": 78.542,
+        "soil_type": "Black Cotton Soil",
+        "ph": 7.0,
+        "organic_matter": 3.3
+    }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "lat": 17.2,
+    "lon": 78.4,
+    "soil_type": "Loamy",
+    "pH": 6.5,
+    "moisture_class": "Medium",
+    "organic_matter": "High"
+  },
+  {
+    "lat": 17.25,
+    "lon": 78.45,
+    "soil_type": "Sandy",
+    "pH": 6.8,
+    "moisture_class": "Low",
+    "organic_matter": "Low"
+  }
+]
